@@ -7,4 +7,5 @@ dependencies = [
 ]
 
 [tool.uv]
-required-environments = ["sys_platform == 'darwin' and platform_machine == 'x86_64'"]
+# Apple Silicon（M 系列芯片）原生 macOS 环境
+required-environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]
